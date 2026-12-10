@@ -72,3 +72,21 @@ Southern Illinois University Carbondale
 December 2026
 
 Faculty Technical Supervisor: Professor Chuxiong Wu
+
+
+## Environment and Setup
+
+This research was conducted using Python 3.9.25 on an AlmaLinux GPU server.
+
+The scripts require:
+- Python dependencies listed in requirements.txt
+- A CUDA-compatible GPU
+- Qwen model stored in models/qwen2.5-3b
+- Mistral model stored in models/mistral-7b
+- A prepared dataset at email_dataset/test_sample_500.csv
+
+The final analysis also requires manually verified classification results.
+
+Raw email data, model weights, and detailed research outputs are intentionally excluded from this public repository for privacy and storage.
+
+This repository showcases my academic research experiment rather than a production-ready phishing detection application.
